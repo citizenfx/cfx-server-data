@@ -66,7 +66,7 @@ function formatPlayerNameTag(i, templateStr)
     local context = {
         name = GetPlayerName(i),
         i = i,
-        global = _G
+        ["global"] = _G
     }
 
     if IsDuplicityVersion() then

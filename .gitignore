@@ -5,4 +5,5 @@
 /logs/
 /local-database/
 .console-history
+.replxx_history
 .id
